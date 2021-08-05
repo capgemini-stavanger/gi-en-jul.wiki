@@ -10,7 +10,7 @@
 | Table Storage | Azure portal | Table Storage for data used by API |
 
 
-#Users and Authentication
+# Users and Authentication
 Auth0 is responsible for authenticating and authorization of users.
 The following users and roles exists in the system:
 
