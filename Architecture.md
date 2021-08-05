@@ -1,4 +1,3 @@
-# Architecture overview
 
 ![](assets/architecture.png)
 
