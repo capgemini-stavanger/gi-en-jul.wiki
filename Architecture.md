@@ -1,5 +1,5 @@
 
-![](assets/architecture.png)
+![Architecture image](https://raw.githubusercontent.com/capgemini-stavanger/gi-en-jul/master/assets/architecture.png)
 
 | Figure Name  | URL | Short Info |
 |-----------|-----------|-----------|  
