@@ -12,7 +12,9 @@
 
 # Users and Authentication
 Auth0 is responsible for authenticating and authorization of users.
+
 [Auth0 docs](https://auth0.com/docs)
+
 [Auth0 API](https://auth0.com/docs/api)
 
 The following users and roles exists in the system:
