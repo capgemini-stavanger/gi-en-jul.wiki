@@ -1,6 +1,6 @@
 # Architecture overview
 
-
+![](assets/architecture.png)
 
 | Figure Name  | URL | Short Info |
 |-----------|-----------|-----------|  
