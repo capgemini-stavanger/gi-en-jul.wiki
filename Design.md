@@ -1,7 +1,9 @@
 The Frog department have contributed with a prototype of the website design. 
 There is still a lot of design changes that have to be implemented according to the prototype. 
 
-The React-library Material UI is used for styling of components. 
+The React-library [Material UI](https://material-ui.com/) of styled components is used throughout the application. 
+The Material UI theme for this application is created in ClientApp/index.tsx, which can be extended for greater consistency. 
+The CSS of components are written in a Styles.tsx file in every folder. 
 
 If you have any questions related to styling Stine Halvorsen is the person to ask.   
 ***
