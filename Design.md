@@ -3,7 +3,7 @@ If you have any questions related to styling Stine Halvorsen is the person to as
 
 ### Miro
 Moodboad, first brainstorming and future ideas: 
-You can find a lot of input-text for the landingPage here as questions, about Gi en jul etc. 
+//You can find a lot of input-text for the landingPage here as questions, about Gi en jul etc. 
 
 https://miro.com/app/board/o9J_lIjy6Xs=/
 
