@@ -1,4 +1,8 @@
 The Frog department have contributed with a prototype of the website design. 
+There is still a lot of design changes that have to be implemented according to the prototype. 
+
+The React-library Material UI is used for styling of components. 
+
 If you have any questions related to styling Stine Halvorsen is the person to ask.   
 ***
 
