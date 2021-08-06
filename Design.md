@@ -1,5 +1,9 @@
+The Frog department have contributed with a prototype of the website design. 
+If you have any questions related to styling Stine Halvorsen is the person to ask.   
+
 ### Miro
 Moodboad, first brainstorming and future ideas: 
+_You can find a lot of input-text for the landingPage here as questions, about Gi en jul etc. _
 
 https://miro.com/app/board/o9J_lIjy6Xs=/
 
