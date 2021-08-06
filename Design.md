@@ -1,7 +1,8 @@
+### Miro
 Moodboad, first brainstorming and future ideas: 
 https://miro.com/app/board/o9J_lIjy6Xs=/
 
-XD: 
+### XD
 Design and functionality for mobile:
 https://xd.adobe.com/view/45fe46b6-efc1-47f2-8853-c8fc68d33aa7-10ad/
 
