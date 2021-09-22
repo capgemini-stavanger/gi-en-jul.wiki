@@ -23,5 +23,7 @@ The deployment actions builds the necessary files for each application and deplo
 4. Start and expiry date/time:
 This URI should be saved as a secret and used directly in the pipeline, just like it is right now. 
 
+More information on generating and using this token can be found [here](https://github.com/marketplace/actions/deploy-to-azure-storage)
+
 ### Onwards
    
