@@ -14,3 +14,5 @@ Users managed by induvidial institutions with the possibility to add new Recipie
 Users managed by Gi en jul administrators. 
 They can see data for their location, and suggest families to givers
 
+
+
