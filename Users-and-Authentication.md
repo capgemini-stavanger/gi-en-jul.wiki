@@ -15,4 +15,3 @@ Users managed by Gi en jul administrators.
 They can see data for their location, and suggest families to givers
 
 
-
